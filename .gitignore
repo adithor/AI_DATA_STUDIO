@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+
+# Node.js
+node_modules/
+*.log
+
+# Docker
+*.env
+*.pid
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Build
+dist/
+build/
+
+# Misc
+*.bak
+*.swp
+*.tmp
